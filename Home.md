@@ -1,3 +1,3 @@
 Welcome to the hello-world wiki! :smile:
 
-[click here](http://github.com)
+[click here](https://github.com/sunlesspizza/hello-world/blob/master/dsouza-fortify-07.pdf)
